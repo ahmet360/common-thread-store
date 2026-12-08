@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Common Thread — Order history</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="css/site.css" />
+    <script type="module" src="js/orders.js"></script>
+  </head>
+  <body data-version="A">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <p class="demo-banner">Class demo store · fake orders only · no payment</p>
+    <header class="site-header wrap">
+      <a class="logo" href="./" aria-label="Common Thread home">Common<span>Thread</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="a/">Version A</a>
+        <a href="b/">Version B</a>
+        <a href="orders.html" aria-current="page">Order history</a>
+      </nav>
+    </header>
+
+    <main id="main" class="wrap">
+      <h1>Order history</h1>
+      <p class="muted">Demo orders placed in Version A or B are saved in this browser, so they're still here after a reload. Another browser or device won't see them.</p>
+
+      <form id="lookup-form" class="section" style="max-width: 480px">
+        <label class="field-label" for="reference">Find an order by reference</label>
+        <input type="text" id="reference" name="reference" placeholder="CT-261208-ABCD" autocomplete="off" />
+        <button class="button" type="submit">Find order</button>
+        <p id="lookup-result" class="total" role="status" hidden></p>
+      </form>
+
+      <section class="section" aria-labelledby="all-title">
+        <h2 id="all-title">All demo orders (newest first)</h2>
+        <p id="empty" class="muted">No demo orders yet. Place one in <a href="a/">Version A</a> or <a href="b/">Version B</a>.</p>
+        <ul id="order-list" class="orders"></ul>
+        <button id="clear-orders" class="button secondary" type="button">Delete all demo orders</button>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>Common Thread is a class project for IS117 at NJIT.</p>
+    </footer>
+  </body>
+</html>

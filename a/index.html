@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Common Thread — Version A (shop first)</title>
+    <meta name="description" content="Common Thread demo store, Version A: the shirt, size, quantity and total come first." />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/site.css" />
+    <script type="module" src="../js/shop.js"></script>
+  </head>
+  <body data-version="A">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <p class="demo-banner">Class demo store · fake orders only · no payment · <a href="../">Compare A and B</a></p>
+    <header class="site-header wrap">
+      <a class="logo" href="./" aria-label="Common Thread home">Common<span>Thread</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="./" aria-current="page">Shop</a>
+        <a href="#creators">For creators</a>
+        <a href="../orders.html">Order history</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="product wrap" aria-labelledby="title">
+        <div class="product-image">
+          <img src="../assets/white-shirt.svg" alt="Plain white short-sleeved T-shirt" width="800" height="880" />
+        </div>
+        <div>
+          <p class="eyebrow">Version A · Shop first</p>
+          <h1 id="title">The everyday white tee.</h1>
+          <p class="muted">One plain white shirt that goes with what you already own. Pick a size, set a quantity and check your total before you order.</p>
+          <p class="price">$18.00 <small>each · sample price for this demo</small></p>
+
+          <form id="order-form" novalidate>
+            <fieldset aria-describedby="size-error">
+              <legend>1. Size</legend>
+              <div class="sizes">
+                <label><input type="radio" name="size" value="S" />S</label>
+                <label><input type="radio" name="size" value="M" />M</label>
+                <label><input type="radio" name="size" value="L" />L</label>
+                <label><input type="radio" name="size" value="XL" />XL</label>
+              </div>
+              <p id="size-error" class="error" role="alert" hidden></p>
+            </fieldset>
+
+            <div>
+              <label class="field-label" for="quantity">2. Quantity (1–10)</label>
+              <div class="qty">
+                <button type="button" data-step="-1" aria-label="Decrease quantity">−</button>
+                <input type="text" id="quantity" name="quantity" value="1" inputmode="numeric" aria-describedby="quantity-error" />
+                <button type="button" data-step="1" aria-label="Increase quantity">+</button>
+              </div>
+              <p id="quantity-error" class="error" role="alert" hidden></p>
+            </div>
+
+            <p class="total" aria-live="polite">Total: <span id="live-total"></span></p>
+            <p class="fine">Demo total = quantity × $18. No shipping or tax in this demo.</p>
+
+            <fieldset>
+              <legend>3. Your details (use fake info)</legend>
+              <label class="field-label" for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="off" placeholder="Test Shopper" aria-describedby="name-error" />
+              <p id="name-error" class="error" role="alert" hidden></p>
+              <label class="field-label" for="email" style="margin-top: 12px">Email</label>
+              <input type="email" id="email" name="email" autocomplete="off" placeholder="test@example.com" aria-describedby="email-error" />
+              <p id="email-error" class="error" role="alert" hidden></p>
+            </fieldset>
+
+            <button class="button" type="submit">Place demo order</button>
+            <p id="storage-warning" class="warning" hidden>This browser is blocking saved data, so demo orders cannot be saved here. Try a normal (not private) window.</p>
+          </form>
+
+          <div id="confirmation" class="confirmation" tabindex="-1" hidden>
+            <p><strong>Demo order placed.</strong> Copy your reference:</p>
+            <p class="ref" data-ref></p>
+            <p data-summary></p>
+            <p>Reload this page or open <a href="../orders.html">Order history</a> to find it again.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="creators" class="section wrap" aria-labelledby="creators-title">
+        <h2 id="creators-title">Made a design? Start here.</h2>
+        <p>Common Thread is planned as a place where student creators share designs with their community. In this demo you can read how to prepare a design. Uploading and selling are <strong>not built yet</strong>.</p>
+        <ol class="steps">
+          <li>Sketch one idea that fits on the front of a white tee.</li>
+          <li>Keep it to two or three colors so it prints cleanly.</li>
+          <li>Write one sentence about who it is for.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>Common Thread is a class project for IS117 at NJIT. Fictional product and sample price. Orders are saved only in this browser.</p>
+    </footer>
+  </body>
+</html>
