@@ -66,9 +66,16 @@ node --test tests/store.test.mjs
 
 ## Peer review and Improve
 
-- GitHub issue from peer: **[FILL: link the real issue]**
-- What I changed: **[FILL]**
-- Retry result: **[FILL]**
+- GitHub issue from peer: [#1, "Similar issue to your portfolio website"](https://github.com/ahmet360/common-thread-store/issues/1). The store had little branding and looked like the class starter.
+- What I changed: I chose one brand archetype, the **Everyman** ("a good shirt for everybody"), which fits a budget everyday shirt and a community of student creators. Then I gave it one identity across A, B and Order history:
+  - a red-thread spool logo and a lowercase "common thread" wordmark
+  - denim, red thread and mustard on canvas cream, with a stitched (dashed) seam motif
+  - Bricolage Grotesque headings and Inter body text
+  - the promise line "A good shirt for everybody, at a price that makes sense", plus a three-point values band in A
+  - B's community story on a full-width denim band
+
+  The shirt, price, form and order logic did not change. All 8 unit tests still pass.
+- Retry result: **[FILL: ask the reviewer to look again]**
 
 ## How AI helped
 

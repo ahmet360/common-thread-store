@@ -5,7 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Common Thread — Version B (community first)</title>
     <meta name="description" content="Common Thread demo store, Version B: the community story comes first, then the same shirt and order form." />
-    <link rel="icon" href="data:," />
+    <link rel="icon" href="../assets/logo-mark.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;600;700;800&display=swap" />
     <link rel="stylesheet" href="../css/site.css" />
     <script type="module" src="../js/shop.js"></script>
   </head>
@@ -13,7 +16,7 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <p class="demo-banner">Class demo store · fake orders only · no payment · <a href="../">Compare A and B</a></p>
     <header class="site-header wrap">
-      <a class="logo" href="./" aria-label="Common Thread home">Common<span>Thread</span></a>
+      <a class="logo" href="./" aria-label="Common Thread home"><img src="../assets/logo-mark.svg" alt="" width="42" height="36" />common<span>thread</span></a>
       <nav class="nav" aria-label="Main">
         <a href="#story">Our idea</a>
         <a href="#shop">Shop</a>
@@ -22,26 +25,30 @@
     </header>
 
     <main id="main">
-      <section id="story" class="story wrap" aria-labelledby="title">
-        <div>
-          <p class="eyebrow">Version B · Community first</p>
-          <h1 id="title">One white tee. Your community's designs.</h1>
-          <p>Common Thread starts with a plain white shirt that's easy to wear every day. The plan is for student creators to put their own designs on it and share them with people they know.</p>
-          <a class="button" href="#shop">Shop the white tee</a>
-        </div>
-        <div class="creator-card">
-          <p class="eyebrow">Sample design story (made up for the demo)</p>
-          <p><strong>"Late Bus"</strong>: a simple line drawing of a campus shuttle, for anyone who has waited for one at 8 AM.</p>
-          <p class="fine">Creator uploads are not built yet. This card shows the idea only.</p>
+      <section id="story" class="story" aria-labelledby="title">
+        <div class="wrap story-inner">
+          <div>
+            <p class="eyebrow">Version B · Community first</p>
+            <h1 id="title">One white tee. <em>Your community's designs.</em></h1>
+            <p>Common Thread starts with a plain white shirt that's easy to wear every day. The plan is for student creators to put their own designs on it and share them with people they know.</p>
+            <a class="button light" href="#shop">Shop the white tee</a>
+          </div>
+          <div class="creator-card">
+            <p class="eyebrow">Sample design story (made up for the demo)</p>
+            <p><strong>"Late Bus"</strong>: a simple line drawing of a campus shuttle, for anyone who has waited for one at 8 AM.</p>
+            <p class="fine">Creator uploads are not built yet. This card shows the idea only.</p>
+          </div>
         </div>
       </section>
 
-      <section id="shop" class="product wrap" aria-labelledby="shop-title">
+      <section id="shop" class="product wrap" aria-labelledby="shop-title" style="padding-top: 48px">
         <div class="product-image">
+          <span class="badge">One shirt. Everybody.</span>
           <img src="../assets/white-shirt.svg" alt="Plain white short-sleeved T-shirt" width="800" height="880" />
         </div>
         <div>
           <h2 id="shop-title">The everyday white tee</h2>
+          <p class="promise">A good shirt for everybody, at a price that makes sense.</p>
           <p class="price">$18.00 <small>each · sample price for this demo</small></p>
 
           <form id="order-form" novalidate>
@@ -94,6 +101,8 @@
     </main>
 
     <footer class="site-footer wrap">
+      <hr class="stitch" />
+      <p class="footer-brand">common thread · a good shirt for everybody</p>
       <p>Common Thread is a class project for IS117 at NJIT. Fictional product and sample price. Orders are saved only in this browser.</p>
     </footer>
   </body>

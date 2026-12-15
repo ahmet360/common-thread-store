@@ -5,7 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Common Thread — Version A (shop first)</title>
     <meta name="description" content="Common Thread demo store, Version A: the shirt, size, quantity and total come first." />
-    <link rel="icon" href="data:," />
+    <link rel="icon" href="../assets/logo-mark.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;600;700;800&display=swap" />
     <link rel="stylesheet" href="../css/site.css" />
     <script type="module" src="../js/shop.js"></script>
   </head>
@@ -13,7 +16,7 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <p class="demo-banner">Class demo store · fake orders only · no payment · <a href="../">Compare A and B</a></p>
     <header class="site-header wrap">
-      <a class="logo" href="./" aria-label="Common Thread home">Common<span>Thread</span></a>
+      <a class="logo" href="./" aria-label="Common Thread home"><img src="../assets/logo-mark.svg" alt="" width="42" height="36" />common<span>thread</span></a>
       <nav class="nav" aria-label="Main">
         <a href="./" aria-current="page">Shop</a>
         <a href="#creators">For creators</a>
@@ -24,11 +27,13 @@
     <main id="main">
       <section class="product wrap" aria-labelledby="title">
         <div class="product-image">
+          <span class="badge">One shirt. Everybody.</span>
           <img src="../assets/white-shirt.svg" alt="Plain white short-sleeved T-shirt" width="800" height="880" />
         </div>
         <div>
           <p class="eyebrow">Version A · Shop first</p>
           <h1 id="title">The everyday white tee.</h1>
+          <p class="promise">A good shirt for everybody, at a price that makes sense.</p>
           <p class="muted">One plain white shirt that goes with what you already own. Pick a size, set a quantity and check your total before you order.</p>
           <p class="price">$18.00 <small>each · sample price for this demo</small></p>
 
@@ -80,6 +85,14 @@
         </div>
       </section>
 
+      <section class="values" aria-label="What Common Thread stands for">
+        <ul class="wrap">
+          <li><strong>One fair price</strong>$18 a shirt in this demo. No tiers, no "premium" version.</li>
+          <li><strong>Fits your week</strong>Plain white goes with jeans, work clothes and gym bags.</li>
+          <li><strong>Made by people you know</strong>The plan: designs from student creators, not a faraway brand.</li>
+        </ul>
+      </section>
+
       <section id="creators" class="section wrap" aria-labelledby="creators-title">
         <h2 id="creators-title">Made a design? Start here.</h2>
         <p>Common Thread is planned as a place where student creators share designs with their community. In this demo you can read how to prepare a design. Uploading and selling are <strong>not built yet</strong>.</p>
@@ -92,6 +105,8 @@
     </main>
 
     <footer class="site-footer wrap">
+      <hr class="stitch" />
+      <p class="footer-brand">common thread · a good shirt for everybody</p>
       <p>Common Thread is a class project for IS117 at NJIT. Fictional product and sample price. Orders are saved only in this browser.</p>
     </footer>
   </body>
